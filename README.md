@@ -4,6 +4,10 @@ Import the open tasks of a [Taskade](https://www.taskade.com) project as TODO bl
 
 Taskade is an AI-native workspace where Taskade Genesis turns one prompt into a live, hosted app with AI agents and automations.
 
+![Open tasks of a Taskade project imported as TODO blocks](./screenshots/demo.png)
+
+The image shows the output of the import command, made with placeholder data and shown in the Logseq web demo with a file graph. It is not a screenshot of the desktop app.
+
 ## Commands
 
 - **Slash command `/Taskade: Import open tasks`** inserts the open tasks of a project as TODO blocks under the current block.
