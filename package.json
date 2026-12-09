@@ -1,0 +1,41 @@
+{
+	"name": "logseq-plugin-taskade",
+	"version": "1.0.0",
+	"description": "Import the open tasks of a Taskade project as TODO blocks, and send a block to a Taskade project as a task.",
+	"main": "dist/index.html",
+	"type": "module",
+	"private": true,
+	"author": "John Xie",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/johnxie/logseq-plugin-taskade.git"
+	},
+	"keywords": [
+		"logseq",
+		"logseq-plugin",
+		"taskade",
+		"tasks"
+	],
+	"logseq": {
+		"id": "logseq-plugin-taskade",
+		"title": "Taskade",
+		"icon": "./icon.png",
+		"main": "dist/index.html",
+		"unsupportedGraphType": "db"
+	},
+	"scripts": {
+		"build": "tsc --noEmit && node build.mjs",
+		"test": "node --test \"tests/*.test.ts\"",
+		"package": "npm run build && node package.mjs",
+		"live-test": "esbuild scripts/live-test.ts --bundle --platform=node --format=esm --outfile=.cache/live-test.mjs --log-level=warning && node .cache/live-test.mjs"
+	},
+	"dependencies": {
+		"@logseq/libs": "0.2.12"
+	},
+	"devDependencies": {
+		"@types/node": "^22.20.7",
+		"esbuild": "^0.28.2",
+		"typescript": "^5.9.3"
+	}
+}
